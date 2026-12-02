@@ -111,5 +111,19 @@ $('themeToggle').addEventListener('click', () => {
         isDark ? 'dark' : 'light'
     );
 });
+if ("serviceWorker" in navigator) {
 
+  window.addEventListener("load", () => {
+
+    navigator.serviceWorker.register("/sw.js")
+      .then(() => {
+        console.log("PWA active");
+      })
+      .catch(error => {
+        console.error(error);
+      });
+
+  });
+
+}
 init();
