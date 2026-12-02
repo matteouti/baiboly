@@ -1,0 +1,348 @@
+{
+  "title": "Biboly",
+  "subtitle": "Baiboly Masina",
+  "testaments": [
+    {
+      "id": "taloha",
+      "name": "Testamenta Taloha",
+      "books": [
+        {
+          "id": "genesisy",
+          "name": "Genesisy",
+          "file": "data/testamenta-taloha/genesisy.json"
+        },
+        {
+          "id": "eksodosy",
+          "name": "Eksodosy",
+          "file": "data/testamenta-taloha/eksodosy.json"
+        },
+        {
+          "id": "levitikosy",
+          "name": "Levitikosy",
+          "file": "data/testamenta-taloha/levitikosy.json"
+        },
+        {
+          "id": "nomery",
+          "name": "Nomery",
+          "file": "data/testamenta-taloha/nomery.json"
+        },
+        {
+          "id": "deoteronomia",
+          "name": "Deoteronomia",
+          "file": "data/testamenta-taloha/deoteronomia.json"
+        },
+        {
+          "id": "josoa",
+          "name": "Josoa",
+          "file": "data/testamenta-taloha/josoa.json"
+        },
+        {
+          "id": "mpitsara",
+          "name": "Mpitsara",
+          "file": "data/testamenta-taloha/mpitsara.json"
+        },
+        {
+          "id": "rota",
+          "name": "Rota",
+          "file": "data/testamenta-taloha/rota.json"
+        },
+        {
+          "id": "1-samoela",
+          "name": "1 Samoela",
+          "file": "data/testamenta-taloha/1-samoela.json"
+        },
+        {
+          "id": "2-samoela",
+          "name": "2 Samoela",
+          "file": "data/testamenta-taloha/2-samoela.json"
+        },
+        {
+          "id": "1-mpanjaka",
+          "name": "1 Mpanjaka",
+          "file": "data/testamenta-taloha/1-mpanjaka.json"
+        },
+        {
+          "id": "2-mpanjaka",
+          "name": "2 Mpanjaka",
+          "file": "data/testamenta-taloha/2-mpanjaka.json"
+        },
+        {
+          "id": "1-tantara",
+          "name": "1 Tantara",
+          "file": "data/testamenta-taloha/1-tantara.json"
+        },
+        {
+          "id": "2-tantara",
+          "name": "2 Tantara",
+          "file": "data/testamenta-taloha/2-tantara.json"
+        },
+        {
+          "id": "ezra",
+          "name": "Ezra",
+          "file": "data/testamenta-taloha/ezra.json"
+        },
+        {
+          "id": "nehemia",
+          "name": "Nehemia",
+          "file": "data/testamenta-taloha/nehemia.json"
+        },
+        {
+          "id": "estera",
+          "name": "Estera",
+          "file": "data/testamenta-taloha/estera.json"
+        },
+        {
+          "id": "joba",
+          "name": "Joba",
+          "file": "data/testamenta-taloha/joba.json"
+        },
+        {
+          "id": "salamo",
+          "name": "Salamo",
+          "file": "data/testamenta-taloha/salamo.json"
+        },
+        {
+          "id": "ohabolana",
+          "name": "Ohabolana",
+          "file": "data/testamenta-taloha/ohabolana.json"
+        },
+        {
+          "id": "mpitoriteny",
+          "name": "Mpitoriteny",
+          "file": "data/testamenta-taloha/mpitoriteny.json"
+        },
+        {
+          "id": "tononkira",
+          "name": "Tononkira",
+          "file": "data/testamenta-taloha/tononkira.json"
+        },
+        {
+          "id": "isaia",
+          "name": "Isaia",
+          "file": "data/testamenta-taloha/isaia.json"
+        },
+        {
+          "id": "jeremia",
+          "name": "Jeremia",
+          "file": "data/testamenta-taloha/jeremia.json"
+        },
+        {
+          "id": "fitomaniana",
+          "name": "Fitomaniana",
+          "file": "data/testamenta-taloha/fitomaniana.json"
+        },
+        {
+          "id": "ezekiela",
+          "name": "Ezekiela",
+          "file": "data/testamenta-taloha/ezekiela.json"
+        },
+        {
+          "id": "daniela",
+          "name": "Daniela",
+          "file": "data/testamenta-taloha/daniela.json"
+        },
+        {
+          "id": "hosea",
+          "name": "Hosea",
+          "file": "data/testamenta-taloha/hosea.json"
+        },
+        {
+          "id": "joela",
+          "name": "Joela",
+          "file": "data/testamenta-taloha/joela.json"
+        },
+        {
+          "id": "amosa",
+          "name": "Amosa",
+          "file": "data/testamenta-taloha/amosa.json"
+        },
+        {
+          "id": "obadia",
+          "name": "Obadia",
+          "file": "data/testamenta-taloha/obadia.json"
+        },
+        {
+          "id": "jona",
+          "name": "Jona",
+          "file": "data/testamenta-taloha/jona.json"
+        },
+        {
+          "id": "mika",
+          "name": "Mika",
+          "file": "data/testamenta-taloha/mika.json"
+        },
+        {
+          "id": "nahoma",
+          "name": "Nahoma",
+          "file": "data/testamenta-taloha/nahoma.json"
+        },
+        {
+          "id": "habakoka",
+          "name": "Habakoka",
+          "file": "data/testamenta-taloha/habakoka.json"
+        },
+        {
+          "id": "zefania",
+          "name": "Zefania",
+          "file": "data/testamenta-taloha/zefania.json"
+        },
+        {
+          "id": "hagay",
+          "name": "Hagay",
+          "file": "data/testamenta-taloha/hagay.json"
+        },
+        {
+          "id": "zakaria",
+          "name": "Zakaria",
+          "file": "data/testamenta-taloha/zakaria.json"
+        },
+        {
+          "id": "malakia",
+          "name": "Malakia",
+          "file": "data/testamenta-taloha/malakia.json"
+        }
+      ]
+    },
+    {
+      "id": "vaovao",
+      "name": "Testamenta Vaovao",
+      "books": [
+        {
+          "id": "matio",
+          "name": "Matio",
+          "file": "data/testamenta-vaovao/matio.json"
+        },
+        {
+          "id": "marka",
+          "name": "Marka",
+          "file": "data/testamenta-vaovao/marka.json"
+        },
+        {
+          "id": "lioka",
+          "name": "Lioka",
+          "file": "data/testamenta-vaovao/lioka.json"
+        },
+        {
+          "id": "jaona",
+          "name": "Jaona",
+          "file": "data/testamenta-vaovao/jaona.json"
+        },
+        {
+          "id": "asanny-apostoly",
+          "name": "Asan’ny Apostoly",
+          "file": "data/testamenta-vaovao/asanny-apostoly.json"
+        },
+        {
+          "id": "romana",
+          "name": "Romana",
+          "file": "data/testamenta-vaovao/romana.json"
+        },
+        {
+          "id": "1-korintianina",
+          "name": "1 Korintianina",
+          "file": "data/testamenta-vaovao/1-korintianina.json"
+        },
+        {
+          "id": "2-korintianina",
+          "name": "2 Korintianina",
+          "file": "data/testamenta-vaovao/2-korintianina.json"
+        },
+        {
+          "id": "galatianina",
+          "name": "Galatianina",
+          "file": "data/testamenta-vaovao/galatianina.json"
+        },
+        {
+          "id": "efesianina",
+          "name": "Efesianina",
+          "file": "data/testamenta-vaovao/efesianina.json"
+        },
+        {
+          "id": "filipianina",
+          "name": "Filipianina",
+          "file": "data/testamenta-vaovao/filipianina.json"
+        },
+        {
+          "id": "kolosianina",
+          "name": "Kolosianina",
+          "file": "data/testamenta-vaovao/kolosianina.json"
+        },
+        {
+          "id": "1-tesalonianina",
+          "name": "1 Tesalonianina",
+          "file": "data/testamenta-vaovao/1-tesalonianina.json"
+        },
+        {
+          "id": "2-tesalonianina",
+          "name": "2 Tesalonianina",
+          "file": "data/testamenta-vaovao/2-tesalonianina.json"
+        },
+        {
+          "id": "1-timoty",
+          "name": "1 Timoty",
+          "file": "data/testamenta-vaovao/1-timoty.json"
+        },
+        {
+          "id": "2-timoty",
+          "name": "2 Timoty",
+          "file": "data/testamenta-vaovao/2-timoty.json"
+        },
+        {
+          "id": "titosy",
+          "name": "Titosy",
+          "file": "data/testamenta-vaovao/titosy.json"
+        },
+        {
+          "id": "filemona",
+          "name": "Filemona",
+          "file": "data/testamenta-vaovao/filemona.json"
+        },
+        {
+          "id": "hebreo",
+          "name": "Hebreo",
+          "file": "data/testamenta-vaovao/hebreo.json"
+        },
+        {
+          "id": "jakoba",
+          "name": "Jakoba",
+          "file": "data/testamenta-vaovao/jakoba.json"
+        },
+        {
+          "id": "1-petera",
+          "name": "1 Petera",
+          "file": "data/testamenta-vaovao/1-petera.json"
+        },
+        {
+          "id": "2-petera",
+          "name": "2 Petera",
+          "file": "data/testamenta-vaovao/2-petera.json"
+        },
+        {
+          "id": "1-jaona",
+          "name": "1 Jaona",
+          "file": "data/testamenta-vaovao/1-jaona.json"
+        },
+        {
+          "id": "2-jaona",
+          "name": "2 Jaona",
+          "file": "data/testamenta-vaovao/2-jaona.json"
+        },
+        {
+          "id": "3-jaona",
+          "name": "3 Jaona",
+          "file": "data/testamenta-vaovao/3-jaona.json"
+        },
+        {
+          "id": "joda",
+          "name": "Joda",
+          "file": "data/testamenta-vaovao/joda.json"
+        },
+        {
+          "id": "apokalypsy",
+          "name": "Apokalypsy",
+          "file": "data/testamenta-vaovao/apokalypsy.json"
+        }
+      ]
+    }
+  ]
+}

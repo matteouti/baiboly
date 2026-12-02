@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173f35">
+  <title>Biboly — Baiboly Masina</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="dark">
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">✦</span><span><strong>BIBOLY</strong><small>Baiboly Masina</small></span></a>
+    <div class="top-actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Hanova loko">☾</button>
+      <button id="menuToggle" class="icon-btn mobile-only" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-heading"><span>FAMAKIANA BAIBOLY</span><span class="live-dot"></span></div>
+      <label class="search-box"><span>⌕</span><input id="bookSearch" type="search" placeholder="Mitady boky..."></label>
+      <div id="bookList" class="book-list"><p class="muted loading">Ampidirina ny boky...</p></div>
+      <div class="sidebar-footer">“Ny teninao no fanilon’ny tongotro”<br><b>Salamo 119:105</b></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="welcome-strip">
+        <div><span class="eyebrow">BAIBOLY MASINA</span><h1>Vakio - Saintsaino - Iaino </h1><p>Mitadiava fahendrena sy tari-dalana ao amin’ny Tenin’Andriamanitra.</p></div>
+        <div class="decor-cross">✝</div>
+      </div>
+
+      <section class="reader-card">
+        <div class="reader-toolbar">
+          <div class="breadcrumbs"><span>Baiboly</span><span>›</span><strong id="currentBookLabel">Amosa</strong></div>
+          <div class="toolbar-right"><button id="fontDown" class="small-btn" title="Ahena ny soratra">A−</button><button id="fontUp" class="small-btn" title="Ampitomboina ny soratra">A+</button></div>
+        </div>
+        <div class="chapter-heading">
+          <div><span class="eyebrow">BOKY VOAFIDY</span><h2 id="chapterTitle">Amosa <span>1</span></h2></div>
+          <label class="chapter-select-wrap"><span>TOKO</span><select id="chapterSelect" aria-label="Safidio ny toko"><option value="1">1</option></select></label>
+        </div>
+        <div id="reader" class="verses"><p class="muted">Misafidiana boky hanombohana.</p></div>
+        <div class="reader-navigation">
+          <button id="prevChapter" class="nav-btn" disabled>Toko teo aloha</button>
+          <span id="chapterCounter" class="muted">Toko 1</span>
+          <button id="nextChapter" class="nav-btn">Toko manaraka </button>
+        </div>
+      </section>
+      <footer class="page-footer">BIBOLY <span>•</span> Baiboly Masina Malagasy</footer>
+    </main>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
